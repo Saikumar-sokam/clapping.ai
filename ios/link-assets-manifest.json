@@ -1,0 +1,49 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/fontawesome-webfont.eot",
+      "sha1": "d980c2ce873dc43af460d4d572d441304499f400"
+    },
+    {
+      "path": "assets/fonts/fontawesome-webfont.svg",
+      "sha1": "98a8aa5cf7d62c2eff5f07ede8d844b874ef06ed"
+    },
+    {
+      "path": "assets/fonts/fontawesome-webfont.ttf",
+      "sha1": "13b1eab65a983c7a73bc7997c479d66943f7c6cb"
+    },
+    {
+      "path": "assets/fonts/fontawesome-webfont.woff",
+      "sha1": "28b782240b3e76db824e12c02754a9731a167527"
+    },
+    {
+      "path": "assets/fonts/fontawesome-webfont.woff2",
+      "sha1": "d6f48cba7d076fb6f2fd6ba993a75b9dc1ecbf0c"
+    },
+    {
+      "path": "assets/fonts/FontAwesome.otf",
+      "sha1": "048707bc52ac4b6563aaa383bfe8660a0ddc908c"
+    },
+    {
+      "path": "assets/fonts/Poppins-Bold.ttf",
+      "sha1": "875cf0cecd647bcf22e79d633d868c1b1ec98dfa"
+    },
+    {
+      "path": "assets/fonts/Poppins-Light.ttf",
+      "sha1": "e247a92158e112f8bf7b638c8d95381d66b00dbb"
+    },
+    {
+      "path": "assets/fonts/Poppins-Medium.ttf",
+      "sha1": "283f21b44efbdbf276ba802be2d949a36bbc4233"
+    },
+    {
+      "path": "assets/fonts/Poppins-Regular.ttf",
+      "sha1": "fdd3002e7d814ee47c1c1b8487c72c6bbb3a2d00"
+    },
+    {
+      "path": "assets/fonts/Poppins-SemiBold.ttf",
+      "sha1": "8a4ace9392d06bcb7f8ea2f5169b07e4c383a90d"
+    }
+  ]
+}
